@@ -2,6 +2,7 @@
 Ein Child Theme enthält nur die Anpassungen an dem vorangestellten Parent Theme.
 
 ### Wie kann ich ein Child Theme erstellen?
+Hier ist ein Bild zur Veranschaulichung:
 ![WPTest](https://wpconsultant.de/wp-content/uploads/2017/07/wordpress-theme-design-anpassen.jpeg)
 
 
