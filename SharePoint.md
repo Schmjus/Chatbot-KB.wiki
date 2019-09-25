@@ -1,4 +1,5 @@
-
+# Technik
+Es gibt mehrere Themen zur Technik von Sharepoint
 ## Muss ich SharePoint installieren oder kann ich es online verwenden?
 Antwort Beispiel
 
@@ -18,6 +19,8 @@ Du kannst die Farbe unter Einstellungen > Gestaltung ändern.
 
 ## Kann ich eine Bibliothek anlegen?
 Ja, du kannst in Sharepoint Dokumentbibliotheken anlegen.
+### Wie kann ich eine Bibliothek anlegen?
+Du kannst sie in Einstellungen anlegen.
 
 
 ## Was kann ich alles in Sharepoint machen?
