@@ -1,0 +1,14 @@
+### Was ist ein Child Theme?
+Ein Child Theme enthält nur die Anpassungen an dem vorangestellten Parent Theme.
+
+### Wie kann ich ein Child Theme erstellen?
+Link zu Sharepoint Wiki einfügen
+
+### Wofür kann ich Wordpress verwenden
+Wordpress ist eine einfache Plattform zur Erstellung von Websites für den privaten Gebrauch und kleinere Unternehmen
+
+### Wie kann ich eine Wordpress Seite erstellen?
+Link zu Anleitung einfügen.
+
+### Wieviel kostet Wordpress?
+400000€
