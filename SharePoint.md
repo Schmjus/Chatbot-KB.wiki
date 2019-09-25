@@ -1,4 +1,4 @@
-# Technische Infos
+ Technische Infos
 ## Muss ich SharePoint installieren oder kann ich es online verwenden?
 Antwort Beispiel
 
@@ -10,7 +10,7 @@ Du hast ca. 40 GB zur verfügung
 
 ***
 
-# Gestaltung 
+Gestaltung 
 ## Wie kann ich das Hintergrundbild meiner Seite ändern?
 Du kannst das Hintergrundbild unter Einstellungen > Gestaltung ändern.
 
