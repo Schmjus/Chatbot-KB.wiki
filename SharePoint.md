@@ -32,3 +32,16 @@ Du kannst mit Sharepoint verschiedene Spaces erstellen:
 
 ## Wie kann ich mich registrieren?
 Besuche die Sharepoint Seite und melde dich mit den Daten aus deiner Registrierungsmail an (diese wurde vor Beginn der Vorlesungen an jeden versendet). Bitte beachte, dass das Initialpasswort nach erstmaliger Anmeldung geändert werden muss.
+
+## Wie kann ich ein Wiki in Sharepoint erstellen?
+Ich habe eine Anleitung im Wiki dazu gefunden:
+[Hier kommst du zur Anleitung!](https://hdmdp.sharepoint.com/sites/demo_cms/Wiki/Ein%20Wiki%20in%20Sharepoint%20erstellen.aspx)
+
+## Wie erstelle ich eine Dokumentenbibliothek?
+
+Eine Dokumentenbibliothek ist eine integrierte App in Sharepoint, die du zu deinen Websiteinhalten hinzufügen kannst. Wenn du eine detaillierte Anleitung brauchst klicke [hier!](https://hdmdp.sharepoint.com/sites/demo_cms/Wiki/Dokumentenbibliothek.aspx)
+
+
+
+
+
