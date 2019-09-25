@@ -8,6 +8,8 @@ Du hast ca. 40 GB zur verfügung
 
 
 
+***
+
 # Gestaltung 
 ## Wie kann ich das Hintergrundbild meiner Seite ändern?
 Du kannst das Hintergrundbild unter Einstellungen > Gestaltung ändern.
