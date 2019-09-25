@@ -1,11 +1,19 @@
 # Technische Infos
 ## Muss ich SharePoint installieren oder kann ich es online verwenden?
 Antwort Beispiel
+
+
 ## Wieviel Speicherplatz habe ich in meiner Sharepoint Lizenz zur Verfügung?
 Du hast ca. 40 GB zur verfügung 
+
+
+
 # Gestaltung 
 ## Wie kann ich das Hintergrundbild meiner Seite ändern?
 Du kannst das Hintergrundbild unter Einstellungen > Gestaltung ändern.
+
+
+
 ## Wie kann ich die Farbe der Seite ändern?
 Du kannst die Farbe unter Einstellungen > Gestaltung ändern.
 # Funktionalitäten
