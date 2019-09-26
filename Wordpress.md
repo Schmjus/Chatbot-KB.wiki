@@ -15,8 +15,7 @@ Wordpress ist eine einfache Plattform zur Erstellung von Websites für den priva
 Probier es doch einfach mal aus, was mit Wordpress alles möglich ist :-)
 
 ### Wie kann ich eine Wordpress Seite erstellen?
-Ich glaube die Antwort auf diese Frage, übersteigt die maximale Zeichenausgabe.
-ABER: Ich habe gehört, Herr Prof. Hitzges hat ein exzellentes Skript zu dem Thema. Ist aber ein Geheimnis...
+Ich glaube die Antwort auf diese Frage, übersteigt die maximale Zeichenausgabe. ABER: Ich habe gehört, Herr Prof. Hitzges hat ein exzellentes Skript zu dem Thema. Ist aber ein Geheimnis...Schau mal [hier ](https://e-learning.hdm-stuttgart.de/moodle/mod/folder/view.php?id=105738)nach.
 
 ### Wieviel kostet Wordpress?
 400000€
