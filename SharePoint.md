@@ -1,4 +1,4 @@
-## Hilfe zu Sharepoint
+## Sharepoint
 Alles klar! Dann sag mir einfach, mit was genau ich dir weiterhelfen kann :-)
 
 ## Muss ich SharePoint installieren oder kann ich es online verwenden?
