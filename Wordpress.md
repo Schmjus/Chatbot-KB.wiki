@@ -1,3 +1,6 @@
+### Hilfe zu Wordpress
+Alles klar! Dann sag mir einfach, mit was genau ich dir weiterhelfen kann :-)
+
 ### Was ist ein Child Theme?
 Ein Child Theme enthält nur die Anpassungen an dem vorangestellten Parent Theme.
 
@@ -7,10 +10,13 @@ Hier ist ein Bild zur Veranschaulichung:
 
 
 ### Wofür kann ich Wordpress verwenden
-Wordpress ist eine einfache Plattform zur Erstellung von Websites für den privaten Gebrauch und kleinere Unternehmen
+Wordpress ist eine einfache Plattform zur Erstellung von Websites für den privaten Gebrauch und kleinere Unternehmen. 
+
+Probier es doch einfach mal aus, was mit Wordpress alles möglich ist :-)
 
 ### Wie kann ich eine Wordpress Seite erstellen?
-Link zu Anleitung einfügen.
+Ich glaube die Antwort auf diese Frage, übersteigt die maximale Zeichenausgabe.
+ABER: Ich habe gehört, Herr Prof. Hitzges hat ein exzellentes Skript zu dem Thema. Ist aber ein Geheimnis...
 
 ### Wieviel kostet Wordpress?
 400000€
