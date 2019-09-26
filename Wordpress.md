@@ -1,4 +1,4 @@
-### Hilfe zu Wordpress
+### Wordpress
 Alles klar! Dann sag mir einfach, mit was genau ich dir weiterhelfen kann :-)
 
 ### Was ist ein Child Theme?
