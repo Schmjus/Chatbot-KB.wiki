@@ -1,3 +1,6 @@
+## Hilfe zu Organisatorisches oder Organisation
+Alles klar! Dann sag mir einfach, mit was genau ich dir weiterhelfen kann :-)
+
 ## Wann findet die Klausur statt?
 Sobald die Klausurtermine für dieses Semester feststehen, kann ich dir sagen wann die CMS-Prüfung sein wird. Für mehr Infos besuche am besten die HdM-Website.
 
