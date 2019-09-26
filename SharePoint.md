@@ -1,7 +1,9 @@
-# Technik
-Es gibt mehrere Themen zur Technik von Sharepoint
 ## Muss ich SharePoint installieren oder kann ich es online verwenden?
-Antwort Beispiel
+Du musst Sharepoint nicht installieren. 
+
+
+## Wie soll der Sharepoint Prototyp aussehen?
+Etwa so ähnlich, wie die [Demo Seite](https://hdmdp.sharepoint.com/sites/demo_cms/SitePages/Homepage.aspx).
 
 
 ## Wieviel Speicherplatz habe ich in meiner Sharepoint Lizenz zur Verfügung?
@@ -56,6 +58,20 @@ Enterprise Keywords sind vom Typ Managed Metadata. Allerdings haben Enterprise K
 
 ## Bei dem Versuch eine Enterprise Suche einzurichten erscheint auch nach mehrmaligem Versuch eine Fehlermeldung, dass das Erstellen der Seite nicht geklappt hat. Wie kann das behoben werden? 
 Im Foliensatz zur Suche ist beschrieben, dass das Website-Sammlungs-Feature "SharePoint-Server Veröffentlichungsinfrastruktur" aktiviert sein muss. Erst dann kann man das Unternehmenssuchcenter hinzufügen.
+
+## Wie kann ich Workflows anlegen?
+In Sharepoint gibt es mehrere Worklfows. Ich habe dazu [Anleitungen](https://hdmdp.sharepoint.com/sites/demo_cms/Wiki/Workflows.aspx) gefunden, wenn du wissen willst wie es genau funktioniert.
+
+## Wie hinterlegt man Metadaten?
+Bei verwalteten Metadaten handelt es sich um eine hierarchische Auflistung zentral verwalteter Ausdrücke, die man definieren und anschließend als Attribute für Elemente in Microsoft SharePoint verwenden kann.​[Hier](https://hdmdp.sharepoint.com/sites/demo_cms/Wiki/Metadaten.aspx) habe ich eine genaue Anleitung.
+
+## Wie lege ich Enterprise Keywords an?
+SharePoint ermöglicht an vielen Stellen die Verwendung von Schlüsselwörtern. Hier können Anwender selbst Begriffe eingeben, die ihnen für den jeweiligen Zusammenhang wichtig sind.
+Das steht aber auch nochmal genauer in dieser [Anleitung](https://hdmdp.sharepoint.com/sites/demo_cms/Wiki/Enterprise%20Keywords.aspx)
+
+## Wie richte ich eine Suche in Sharepoint an?
+SharePoint bietet die Möglichkeit, eine eigene Suchseite zu erstellen. Wie das genau funktioniert, steht genau [hier](https://hdmdp.sharepoint.com/sites/demo_cms/Wiki/SharePoint%20Suche.aspx)
+ 
 
 
 
